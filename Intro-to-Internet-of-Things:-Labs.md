@@ -19,7 +19,7 @@ Here are some more funny recipes:
 
 ## Maker Webhook
 
-Let's investigate the [GPIO Mobile Notification](https://ifttt.com/applets/351412p-gpio-mobile-notification). This applet sends you a cellphone notification every time a certain URL is accessed. We can use the python `requests` library to do this every time your button is pressed.
+Let's investigate the [Mobile Notification](https://ifttt.com/if_notifications). This applet sends you a cellphone notification every time a certain URL is accessed. We can use the python `requests` library to do this every time your button is pressed.
 
 To start with, install the applet and test it out. Browse to your "maker webhooks" settings and find your account URL. Browse to the URL and test out the connection with some sample data - you should get a notification on your phone!
 
