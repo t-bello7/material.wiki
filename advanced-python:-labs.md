@@ -123,7 +123,7 @@ The key features that we will implement within this class are the ability to:
 
 ### 8.3 Make your repo public
 
-Make your repository public and share the URL of your repository with the instructors.
+Make your repository public so that we can look it up on GitHub.
 
 
 ### 8.4 Further work
