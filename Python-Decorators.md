@@ -72,7 +72,7 @@ decorated_func()
     I am ordinary
 ```
 
-### @ symbol with decorator {#-symbol-with-decorator}
+### @ symbol with decorator
 
 Instead of assigning the function call to a variable, Python provides a
 much more elegant way to achieve this functionality using the @ symbol.
