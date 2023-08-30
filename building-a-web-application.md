@@ -2,7 +2,7 @@
 ## Teaching Materials
 
 [Teaching Slides](https://gitpitch.com/glblcd/material?p=building-a-web-application)
-| [[Labs|Building-a-Web-Application:-Labs]]
+| [[Labs|building-a-web-application:-labs]]
 
 ## Introduction
 The aim of this module is to:
