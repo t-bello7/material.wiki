@@ -22,3 +22,9 @@
 || [[Cloud IoT platforms \|cloud-iot-platforms]] ||
 
 ## Week 3 - Group Project Week
+| Day | Topic                                                                                                                                                       |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Class divided into groups of max. 4 and min. 3. They can pick their own groups but everyone should have a group.                                            |
+| 1   | Project scoping - Groups come up with their ideas. Instructors help each group scope out a project that stretches them and they can complete by Thursday. |
+| 1-4 | Groups working on their projects with guidance from instructors                                                                                             |
+| 5   | Class Presentations                                                                                                                                         |
