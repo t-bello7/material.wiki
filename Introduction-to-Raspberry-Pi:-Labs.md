@@ -8,7 +8,7 @@ Work through this lab on your own or with friends. We'll do the first few topics
 Push the SD card firmly into your Raspberry Pi. Plug the Keyboard and Mouse into the USB ports on the side, and plug in the screen using the HDMI cable that comes with it.
 
 Finally, using the cable that comes with your Pi, plug it in! Check you can see the green light on the board, and you should see the Raspberry Pi logo on the screen. 
-
+<!-- 
 ## Install
 
 First, check you're connected to the internet!
@@ -23,13 +23,33 @@ Then enter these commands:
     sudo rpi-update
     sudo shutdown -r now
 
-Some of them might take quite a while - we're downloading the latest version of the Raspbian OS, so you have all the latest patches.
+Some of them might take quite a while - we're downloading the latest version of the Raspberry Pi OS, so you have all the latest patches. -->
+
+## System Configuration 
+
+After setting up the Raspberry pi, the system configuration wizard pops up. The Raspberry pi OS will ask for several configuration to be set up. You need to select the preferred settings to configure.
+
+The configuration wizard starts from the Language selection all the way it goes to the keyboard, network, time zone and login user account setup. 
+
+
+## Install
+Once your raspberry pi has completed booting,  we need to update the Raspberry Pi Os and its programs. Use the mouse to click the raspberry icon in the top-left corner of the screen, then find the Terminal in the Accessories menu.
+
+Then enter these commands:
+    sudo apt-get update
+    sudo apt-get -y upgrade
+    sudo apt-get -y install rpi-update
+    sudo rpi-update
+    sudo shutdown -r now
+
+Some of them might take quite a while - we're downloading the latest version of the Raspberry Pi OS, so you have all the latest patches.
 
 ## Setup
+Re-open the Terminal app. Use the `whoami` command to find out your username - what is it?
 
-Once your raspberry pi has rebooted, re-open the Terminal app. Use the `whoami` command to find out your username - what is it?
+The user should be the username that was setup at the system configuration.
 
-The Raspberry Pi comes with a default user called *pi*, who has the password *raspberry*. Let's add a new user and do some setup. Enter the following commands, replacing "\<username\>" with a username you want to use. Try your first name!
+Let's add a new user and do some setup. Enter the following commands, replacing "\<username\>" with a username you want to use. Try your first name!
 
     sudo adduser <username>
     sudo usermod -a -G adm,dialout,cdrom,sudo,audio,video,plugdev,games,users,input,netdev,spi,i2c,gpio <username>
@@ -74,9 +94,9 @@ postgresql, a database:
 
     sudo apt-get install postgresql
 
-Ninja, an IDE:
+vscode, an IDE:
 
-    sudo apt-get install ninja-ide
+    sudo apt-get install code
 
 Mosquitto, an MQTT client we'll be using next week:
 
